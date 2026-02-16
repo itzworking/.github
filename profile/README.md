@@ -4,9 +4,9 @@ Building tools for builders.
 
 ### Projects
 
-🔧 **[ITzWorking](https://itzworking.io)** — Opinionated TypeScript framework for AWS serverless SaaS. Decorator-driven, single-table DynamoDB, CDK L3 constructs. Ship fast, scale hard.
+🔧 **[ITzWorking](https://www.itzworking.io)** — Opinionated TypeScript framework for AWS serverless SaaS. Decorator-driven, single-table DynamoDB, CDK L3 constructs. Ship fast, scale hard.
 
-🍽️ **[GoTrayful](https://gotrayful.com)** — AI-powered websites for restaurants. From Google data to a professional site in minutes, not weeks.
+🍽️ **[GoTrayful](https://www.gotrayful.com)** — AI-powered websites for restaurants. From Google data to a professional site in minutes, not weeks.
 
 ---
 
