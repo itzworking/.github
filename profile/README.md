@@ -1,15 +1,11 @@
 # ITzWorking
 
-Building tools for builders.
+Founder-led, AI-native dev agency. We ship in weeks what traditional
+agencies ship in months, at a production bar.
 
-### Projects
+Five pillars: specification, context, verification, architecture, hardening.
+The agency runs ~90% on Nexus, our own internal OS.
 
-🔧 **[ITzWorking](https://www.itzworking.io)** — Opinionated TypeScript framework for AWS serverless SaaS. Decorator-driven, single-table DynamoDB, CDK L3 constructs. Ship fast, scale hard.
+**[itzworking.io](https://www.itzworking.io)** · [CTO Session](https://www.itzworking.io/cto-session) · [The Forge](https://www.itzworking.io/forge)
 
-🧱 **[ITzBrix](https://www.itzbrix.com)** — Website Generation Engine as a Service. Generate, edit, and publish websites at scale through a configurable API. White-label ready.
-
-🍽️ **[GoTrayful](https://www.gotrayful.com)** — AI-powered websites for restaurants. From Google data to a professional site in minutes, not weeks. Powered by ITzBrix.
-
----
-
-Built by [@itz-julien](https://github.com/itz-julien)
+Built by [@itz-julien](https://github.com/itz-julien) · [itzjulien.com](https://www.itzjulien.com)
